@@ -1,5 +1,7 @@
 # Introduction
 
+**The contents of this page may be out-dated. Please refer to the official [tkDNN repositroy](https://github.com/ceccocats/tkDNN) for the most up-to-date information.**
+
 `tkDNN` is a library used for accelerating inference performance using cuDNN and TensorRT.
 
 This wiki page is part of #45 and it will attempt to go over the details required to get pre-trained/custom YOLO object detector models to inference on developer devices and also Nvidia Jetson embedded systems.
